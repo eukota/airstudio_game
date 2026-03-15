@@ -1,0 +1,5 @@
+{
+  "name": "Neon Arena Multiplayer",
+  "description": "A real-time multiplayer arena game demonstrating full-stack capabilities with WebSockets and Express.",
+  "requestFramePermissions": []
+}
